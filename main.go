@@ -413,8 +413,8 @@ func main() {
 	// Séances
 	mux.HandleFunc("GET /seances", getSeances)
 	mux.HandleFunc("GET /seances/disponibles", getSeancesDisponibles)
+	mux.HandleFunc("GET /seances/{id}", getSeanceByID)
 	mux.HandleFunc("POST /seances", creerSeance)
-	mux.HandleFunc("PUT /seances/{id}", mettreAJourSeance)
 	mux.HandleFunc("PUT /seances/{id}", mettreAJourSeance)
 
 	// Réservations
